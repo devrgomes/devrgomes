@@ -26,9 +26,6 @@ Trabalho com qualidade de software: testo funcionalidades novas e existentes, va
 
 ### 🚀 Projetos em destaque
 
-**[App de Finanças Pessoais](https://github.com/devrgomes/APP_FinancasPessoais)** · TypeScript, React, Vite, Tailwind, Vitest
-PWA com painel inicial, evolução patrimonial de 12 meses e lançamentos com filtros, edição e exclusão. As regras de negócio ficam separadas da interface e são cobertas por testes automatizados. Em desenvolvimento.
-
 **[Prova Técnica Geração Caldeira 2025](https://github.com/devrgomes/ProvaGC)** · Java
 Exercícios resolvidos para o processo seletivo.
 
@@ -65,9 +62,6 @@ I work in software quality: testing new and existing features, validating busine
 - 🤖 Next: test automation with **Playwright + TypeScript**
 
 ### 🚀 Featured projects
-
-**[Personal Finance App](https://github.com/devrgomes/APP_FinancasPessoais)** · TypeScript, React, Vite, Tailwind, Vitest
-A PWA with a home dashboard, a 12-month net worth chart and transactions with filters, editing and deletion. Business rules are kept apart from the interface and covered by automated tests. Work in progress.
 
 **[Geração Caldeira 2025 Technical Test](https://github.com/devrgomes/ProvaGC)** · Java
 Exercises solved for the selection process.
