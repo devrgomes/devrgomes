@@ -24,7 +24,7 @@ Trabalho com qualidade de software: testo funcionalidades novas e existentes, va
 - 📘 **ISTQB CTFL v4.0**
 - 🤖 Próximo passo: automação com **Playwright + TypeScript**
 
-### 🚀 Projetos em destaque
+### 🚀 Projeto
 
 **[Prova Técnica Geração Caldeira 2025](https://github.com/devrgomes/ProvaGC)** · Java
 Exercícios resolvidos para o processo seletivo.
@@ -38,6 +38,8 @@ Exercícios resolvidos para o processo seletivo.
 ### 🤝 Voluntariado
 
 **FADTECH** (2024): ensinei lógica de programação e Python a jovens e adolescentes e ajudei a criar o material didático. O projeto foi destaque em reportagem da Record.
+
+📫 Confira meu [LinkedIn](https://www.linkedin.com/in/qargomes/)
 
 ---
 
@@ -61,7 +63,7 @@ I work in software quality: testing new and existing features, validating busine
 - 📘 **ISTQB CTFL v4.0**
 - 🤖 Next: test automation with **Playwright + TypeScript**
 
-### 🚀 Featured projects
+### 🚀 Project
 
 **[Geração Caldeira 2025 Technical Test](https://github.com/devrgomes/ProvaGC)** · Java
 Exercises solved for the selection process.
@@ -76,6 +78,4 @@ Exercises solved for the selection process.
 
 **FADTECH** (2024): taught programming logic and Python to teenagers and young people, and helped create the teaching materials. The project was featured in a Record TV news report.
 
----
-
-📫 [LinkedIn](https://www.linkedin.com/in/qargomes/)
+📫 Check out my [LinkedIn](https://www.linkedin.com/in/qargomes/)
